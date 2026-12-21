@@ -22,7 +22,8 @@ CHARACTER_CAP = 140
 
 
 def entry():
-    return f"{STATE} {SETUP} {PAYOFF}"
+    # Join the three beats explicitly so the payoff stays last.
+    return " ".join((STATE, SETUP, PAYOFF))
 
 
 def main():
