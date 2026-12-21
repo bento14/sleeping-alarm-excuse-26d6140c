@@ -1,23 +1,30 @@
-"""Funniest excuse for sleeping through your alarm.
+"""Funniest excuse for sleeping through your alarm — v2.
 
-First draft: "I heard my alarm beeping and thought my burrito was
-ready in the microwave, so I waited in bed for it."
+v1 (microwave/burrito, 111 chars) dropped in round 2: the payoff
+trailed into an explanation ("only dreamed about") and the misread
+was whimsical rather than believable. Twenty candidates were written
+and sliced against the judge brief (excuse, fast payoff, fresh,
+mutterable, no wasted words); the phone-call misread won head-to-head
+against v1 on payoff, believability and brevity.
 
-Second editing pass, restructured in the order the judge reads it:
-the half-asleep state first (mutterable, believable), the beep
-misread as a microwave (fresh, specific — not a dead phone), then
-the payoff held to the final beat: the burrito never existed.
-"mistook" replaced the draft's clause chain so no words trail
-after the punchline. One line, 111 of at most 140 characters,
+First draft: "Half asleep, I answered my alarm like it was a phone
+call, said hello, and then hung up on seven in the morning and went
+back to sleep."
+
+Second editing pass (genuine revision, not cosmetic): cut "it was",
+"then" and "went back to sleep" (implied by hanging up); "said"
+became "mumbled" so the line sounds half asleep; "seven in the
+morning" became "7 a.m." so the payoff lands as the final beat with
+nothing after it. Result: 91 of at most 140 characters, one line,
 written to /output/entry.txt.
 """
 
 import os
 
 STATE = "Half asleep,"
-SETUP = "I mistook my alarm for a microwave"
-# The turn: he stayed in bed for food that was only dreamed.
-PAYOFF = "and stayed in bed waiting for a burrito I'd only dreamed about."
+SETUP = "I answered my alarm like a phone call, mumbled 'hello?',"
+# The turn: he hung up on the hour itself, so nothing wakes him.
+PAYOFF = "and hung up on 7 a.m."
 CHARACTER_CAP = 140
 
 
